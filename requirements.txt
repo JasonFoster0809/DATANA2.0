@@ -1,0 +1,9 @@
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+Flask-Login
+pandas
+openpyxl
+google-generativeai
+werkzeug
+requests
